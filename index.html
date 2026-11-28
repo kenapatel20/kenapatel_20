@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kena Patel | AI & ML Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#0b0d14;--panel:#141824;--text:#edf0f8;--muted:#a5adbf;--mint:#67f2c4;--violet:#9a86ff;--line:rgba(255,255,255,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 12% 12%,rgba(154,134,255,.12),transparent 30%),radial-gradient(circle at 90% 78%,rgba(103,242,196,.08),transparent 26%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:'Space Grotesk';font-weight:700;letter-spacing:-1px}.logo span{color:var(--mint)}
+.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--mint)}
+.pill{border:1px solid var(--line);padding:9px 15px;border-radius:30px;font-size:13px;color:var(--mint)}
+.hero{min-height:78vh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px;padding:65px 0}
+.eyebrow{color:var(--mint);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-family:'Space Grotesk';font-size:clamp(46px,7vw,86px);line-height:.98;letter-spacing:-4px;margin:18px 0}
+h1 em{font-style:normal;color:var(--violet)}.intro{max-width:580px;color:var(--muted);font-size:18px;line-height:1.7}
+.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{padding:13px 19px;border-radius:12px;background:var(--mint);color:#10131b;font-weight:700;font-size:14px}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+.visual{position:relative;min-height:340px;display:grid;place-items:center}.orbit{width:290px;height:290px;border:1px solid rgba(154,134,255,.38);border-radius:50%;position:relative;animation:spin 22s linear infinite}.orbit:before{content:"";position:absolute;inset:32px;border:1px dashed rgba(103,242,196,.35);border-radius:50%}.orbcore{position:absolute;inset:74px;border-radius:30%;transform:rotate(45deg);background:linear-gradient(135deg,rgba(154,134,255,.5),rgba(103,242,196,.23));box-shadow:0 0 80px rgba(154,134,255,.18);animation:pulse 4s ease-in-out infinite}.dot{position:absolute;width:15px;height:15px;background:var(--mint);border-radius:50%;top:17px;left:50%;box-shadow:0 0 18px var(--mint)}.orbit2{position:absolute;width:370px;height:180px;border:1px solid rgba(103,242,196,.23);border-radius:50%;transform:rotate(-25deg)}.float{position:absolute;background:#181e2d;border:1px solid var(--line);padding:13px 16px;border-radius:14px;font-size:13px;box-shadow:0 15px 35px rgba(0,0,0,.25)}.float.a{top:24px;right:8px}.float.b{bottom:34px;left:0;color:var(--mint)}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.55;transform:rotate(45deg) scale(.92)}}
+section{padding:80px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px;gap:20px}h2{font-family:'Space Grotesk';font-size:clamp(32px,4vw,48px);letter-spacing:-2px;margin:8px 0}.sub{color:var(--muted);max-width:520px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:rgba(20,24,36,.82);border:1px solid var(--line);border-radius:20px;padding:24px;transition:.25s transform,.25s border}.card:hover{transform:translateY(-5px);border-color:rgba(103,242,196,.45)}.card .num{color:var(--mint);font-size:12px;letter-spacing:1px}.card h3{font-family:'Space Grotesk';margin:14px 0 8px;font-size:20px}.card p{color:var(--muted);line-height:1.6;margin:0}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{border:1px solid var(--line);border-radius:20px;padding:6px 10px;font-size:12px;color:#c5ccdb}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.quote{font-family:'Space Grotesk';font-size:25px;line-height:1.4;padding:30px;background:linear-gradient(140deg,rgba(154,134,255,.14),rgba(103,242,196,.06));border:1px solid var(--line);border-radius:22px}.abouttext{color:var(--muted);line-height:1.8}.skillgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.skill strong{display:block;margin-bottom:6px}.skill small{color:var(--muted)}
+.timeline{display:grid;gap:14px}.timelineitem{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}.timelineitem time{color:var(--mint);font-size:13px}.timelineitem h3{margin:0 0 6px}.timelineitem p{margin:0;color:var(--muted);line-height:1.6}
+.certgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.cert{border:1px solid var(--line);border-radius:18px;padding:23px;background:var(--panel)}.cert .stamp{font-size:26px}.cert h3{font-size:17px;line-height:1.45}.cert p{color:var(--muted);font-size:14px;line-height:1.5}.cert .date{color:var(--mint);font-size:12px}
+.contactbox{padding:40px;border-radius:26px;border:1px solid rgba(103,242,196,.28);background:linear-gradient(120deg,rgba(103,242,196,.07),rgba(154,134,255,.09));display:flex;justify-content:space-between;align-items:center;gap:25px}.contactbox h2{margin-top:0}.contactbox p{color:var(--muted);max-width:520px;line-height:1.6}
+footer{padding:30px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:translateY(0)}
+
+.photo-visual{min-height:440px}.portrait-frame{position:relative;width:min(370px,86vw);height:430px;border-radius:28px;overflow:hidden;border:1px solid rgba(103,242,196,.28);background:#151a25;box-shadow:0 30px 80px rgba(0,0,0,.35),0 0 45px rgba(154,134,255,.1)}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;filter:saturate(.9)}.portrait-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(9,12,18,.05) 62%,rgba(9,12,18,.85) 100%);pointer-events:none}.portrait-glow{position:absolute;inset:-25%;background:radial-gradient(circle,rgba(103,242,196,.12),transparent 55%);pointer-events:none}.portrait-caption{position:absolute;z-index:2;left:22px;bottom:20px;font-family:'Space Grotesk';font-weight:700;letter-spacing:1.5px;font-size:13px}.portrait-caption small{display:block;color:var(--mint);font-weight:500;font-size:10px;letter-spacing:2px;margin:7px 0 0 20px}.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mint);margin-right:8px;box-shadow:0 0 12px var(--mint)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding:65px 0}.visual{min-height:300px}.grid,.certgrid{grid-template-columns:1fr 1fr}.skillgrid{grid-template-columns:1fr 1fr}.aboutgrid{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a:nth-child(2){display:none}}
+@media(max-width:520px){.grid,.certgrid{grid-template-columns:1fr}.navlinks{font-size:12px}.pill{display:none}.timelineitem{grid-template-columns:1fr;gap:7px}.contactbox{display:block;padding:25px}h1{letter-spacing:-2px}.float.a{right:-2px}.float.b{left:-5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#">KENA<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#learning">Learning</a><a href="#contact">Contact</a></div><a class="pill" href="#contact">Let's connect ↗</a></nav>
+<header class="hero">
+<div>
+<div class="eyebrow">B.Tech • 1st Year • AIML</div>
+<h1>Curious mind.<br><em>Future builder.</em></h1>
+<p class="intro">Hi, I'm Kena Patel — an aspiring technologist exploring Artificial Intelligence, Machine Learning, and the foundations of programming. I’m here to learn by doing, think creatively, and turn ideas into meaningful digital experiences.</p>
+<div class="actions"><a class="btn" href="#about">Explore my journey ↓</a><a class="btn secondary" href="#learning">My learning path</a></div>
+</div>
+<div class="visual photo-visual" aria-label="Portrait of Kena Patel">
+<div class="portrait-frame"><img src="kena-photo.jpg" alt="Kena Patel portrait"><div class="portrait-glow"></div><div class="portrait-caption"><span class="live-dot"></span> KENA PATEL <small>AI &amp; ML STUDENT</small></div></div>
+<div class="float a">✦ Learning in progress</div><div class="float b">AI / ML · Code · Curiosity</div>
+</div>
+</header>
+<section id="about" class="reveal">
+<div class="sectionhead"><div><div class="eyebrow">01 / A little about me</div><h2>Building my base,<br>one concept at a time.</h2></div></div>
+<div class="aboutgrid"><div class="quote">“The best way to predict the future is to keep learning and build it.”</div><div class="abouttext"><p>As a first-year B.Tech student specializing in Artificial Intelligence and Machine Learning, I’m at the beginning of an exciting journey into technology. I enjoy discovering how software works, understanding the logic behind systems, and learning how emerging AI ideas can solve real-world problems.</p><p>My current focus is strengthening fundamentals, exploring new tools, and developing a thoughtful, hands-on approach to learning.</p></div></div>
+</section>
+<section id="skills" class="reveal">
+<div class="sectionhead"><div><div class="eyebrow">02 / Toolkit in progress</div><h2>Foundations & interests</h2></div><p class="sub">Skills I’m currently learning and exploring—my toolkit will grow as I build more.</p></div>
+<div class="skillgrid">
+<div class="skill"><strong>C Programming</strong><small>Programming fundamentals</small></div><div class="skill"><strong>AI Foundations</strong><small>Concepts & applications</small></div><div class="skill"><strong>Machine Learning</strong><small>Beginner exploration</small></div><div class="skill"><strong>Problem Solving</strong><small>Logic & structured thinking</small></div><div class="skill"><strong>Feedback & Growth</strong><small>Constructive feedback</small></div><div class="skill"><strong>Learning Mindset</strong><small>Curiosity & consistency</small></div><div class="skill"><strong>Programming Basics</strong><small>Building strong fundamentals</small></div><div class="skill"><strong>Team Collaboration</strong><small>Open to learning together</small></div>
+</div></section>
+<section id="learning" class="reveal">
+<div class="sectionhead"><div><div class="eyebrow">03 / Proof of learning</div><h2>Courses & certifications</h2></div><p class="sub">A few milestones that mark the effort I’ve put into learning beyond the classroom.</p></div>
+<div class="certgrid">
+<div class="cert"><div class="stamp">⌘</div><h3>Complete Guide to C Programming Foundations</h3><p>Programming foundations and C language concepts.</p><div class="date">LinkedIn Learning · Nov 03, 2026</div><div class="tags"><span class="tag">C</span><span class="tag">Programming</span></div></div>
+<div class="cert"><div class="stamp">✧</div><h3>Artificial Intelligence Foundations: Thinking Machines</h3><p>Introductory AI foundations and machine learning concepts.</p><div class="date">LinkedIn Learning · Nov 04, 2026</div><div class="tags"><span class="tag">AI</span><span class="tag">Machine Learning</span></div></div>
+<div class="cert"><div class="stamp">↗</div><h3>Leadership through Feedback</h3><p>Understanding constructive feedback as a tool for learning and leadership.</p><div class="date">LinkedIn Learning · Nov 14, 2026</div><div class="tags"><span class="tag">Communication</span><span class="tag">Growth</span></div></div>
+</div></section>
+<section class="reveal">
+<div class="sectionhead"><div><div class="eyebrow">04 / The next chapter</div><h2>What I’m working toward</h2></div></div>
+<div class="grid">
+<div class="card"><div class="num">01 — LEARN</div><h3>Stronger fundamentals</h3><p>Deepen my understanding of programming, computational thinking, and core AI/ML concepts.</p></div>
+<div class="card"><div class="num">02 — BUILD</div><h3>Hands-on projects</h3><p>Turn classroom concepts into small experiments and beginner-friendly projects. Projects will be added here as they’re completed.</p></div>
+<div class="card"><div class="num">03 — GROW</div><h3>Collaborate & improve</h3><p>Practice sharing ideas, learning from feedback, and working with others on creative solutions.</p></div>
+</div></section>
+<section id="contact" class="reveal">
+<div class="contactbox"><div><div class="eyebrow">05 / Open to possibilities</div><h2>Let's learn, create<br>and connect.</h2><p>I’m always glad to connect with fellow learners, explore ideas, and discover opportunities to grow in tech.</p></div><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">Find me on LinkedIn ↗</a></div>
+</section>
+<footer><span>© 2026 Kena Patel · Personal learning portfolio</span><span>Made with curiosity & code ✦</span></footer>
+</div>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
